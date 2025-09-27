@@ -1,0 +1,49 @@
+#card{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 8vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: rgb(206, 185, 231);
+
+    color: white;
+
+    box-shadow: 100vh;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    height: 350px;
+
+    width: 700px;
+
+}
+
+input[type="button"]{
+    border-style: none;
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+    color: rgb(92, 18, 182);
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    color: black;
+    cursor: pointer;
+}
+
+body{
+    background-color: rgb(151, 151, 157, 15%);
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0vh;
+}
+
+h1{
+    text-decoration: underline;
+}
